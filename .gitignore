@@ -16,14 +16,31 @@ __pycache__/
 !.env.example
 
 # ---------- 数据 ----------
-# 案件档案、检索结果、缩略图、报告、任务记录都含客户与商标信息，
-# 不进仓库。知识库里只保留纯规则的 markdown。
+# 业务数据（案件档案、检索结果、缩略图、报告、任务记录、过程截图）不进仓库。
+# 随仓库提供的只有运行必需的公共数据：商品分类库与规则文件。
 data/*
+!data/tm.db
 !data/knowledge/
+!data/catalog/
+
+# 知识库：只放分类表源文件、变动说明、规则与统计 json
 data/knowledge/*
 !data/knowledge/rules/
 !data/knowledge/rules/**
 !data/knowledge/manifest.json
+!data/knowledge/basic-info-columns.json
+!data/knowledge/registered-items-summary.json
+!data/knowledge/registered-range.json
+!data/knowledge/商品与服务项目-20261204.xlsx
+!data/knowledge/ncl-13-2026-changes.pdf
+
+# 导入中间件（重建 tm.db 时需要），分批抓取的碎片与备份不进
+data/catalog/*
+!data/catalog/class_index.json
+!data/catalog/groups_override.json
+!data/catalog/patches.json
+!data/catalog/class35.json
+!data/catalog/class42.json
 
 # ---------- 一次性诊断脚本 ----------
 # 下划线开头的是抓取 / 登录 / 探测用的一次性脚本，含账号与本地路径

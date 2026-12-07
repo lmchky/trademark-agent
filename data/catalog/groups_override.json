@@ -1,0 +1,2074 @@
+{
+ "_note": "由目录页（PDF 3-25）解析生成，全 45 类权威群组表；不要手工改，改就改 build_groups.py",
+ "_source": "目录页 OCR，strips=8 overlap=0.35",
+ "1": [
+  {
+   "group_no": "0101",
+   "group_name": "工业气体，单质"
+  },
+  {
+   "group_no": "0102",
+   "group_name": "用于工业、科学、农业、园艺、林业的工业化工原料"
+  },
+  {
+   "group_no": "0103",
+   "group_name": "放射性元素及其化学品"
+  },
+  {
+   "group_no": "0104",
+   "group_name": "用于工业、科学的化学品、化学制剂，不属于其他类别的产品用的化学制品"
+  },
+  {
+   "group_no": "0105",
+   "group_name": "用于农业、园艺、林业的化学品、化学制剂"
+  },
+  {
+   "group_no": "0106",
+   "group_name": "化学试剂"
+  },
+  {
+   "group_no": "0107",
+   "group_name": "摄影用化学用品及材料"
+  },
+  {
+   "group_no": "0108",
+   "group_name": "未加工的人造合成树脂，未加工塑料物质（不包括未加工的天然树脂）"
+  },
+  {
+   "group_no": "0109",
+   "group_name": "肥料"
+  },
+  {
+   "group_no": "0110",
+   "group_name": "灭火、防火用合成物"
+  },
+  {
+   "group_no": "0111",
+   "group_name": "淬火用化学制剂"
+  },
+  {
+   "group_no": "0112",
+   "group_name": "焊接用化学制剂"
+  },
+  {
+   "group_no": "0113",
+   "group_name": "食品、药品及化妆品工业用化学品（不包括食品用防腐盐）"
+  },
+  {
+   "group_no": "0114",
+   "group_name": "料及皮革用化学品"
+  },
+  {
+   "group_no": "0115",
+   "group_name": "工业用黏合剂和胶"
+  },
+  {
+   "group_no": "0116",
+   "group_name": "纸浆"
+  }
+ ],
+ "2": [
+  {
+   "group_no": "0201",
+   "group_name": "染料，媒染剂（不包括食用）"
+  },
+  {
+   "group_no": "0202",
+   "group_name": "颜料（不包括食用、绝缘用），绘画、装饰、印刷和艺术用金属箔及金属粉·"
+  },
+  {
+   "group_no": "0203",
+   "group_name": "食品着色剂"
+  },
+  {
+   "group_no": "0204",
+   "group_name": "油墨"
+  },
+  {
+   "group_no": "0205",
+   "group_name": "涂料，油漆及附料（不包括绝缘漆）"
+  },
+  {
+   "group_no": "0206",
+   "group_name": "防锈剂，木材防腐剂"
+  },
+  {
+   "group_no": "0207",
+   "group_name": "未加工的天然树脂"
+  }
+ ],
+ "3": [
+  {
+   "group_no": "0301",
+   "group_name": "肥皂，香皂及其他人用洗洁物品，洗衣用漂白剂及其他物料"
+  },
+  {
+   "group_no": "0302",
+   "group_name": "清洁、去渍用制剂"
+  },
+  {
+   "group_no": "0303",
+   "group_name": "抛光、擦亮制剂"
+  },
+  {
+   "group_no": "0304",
+   "group_name": "研磨用材料及其制剂"
+  },
+  {
+   "group_no": "0306",
+   "group_name": "化妆品（不包括动物用化妆品）"
+  },
+  {
+   "group_no": "0307",
+   "group_name": "牙膏，洗牙用制剂"
+  },
+  {
+   "group_no": "0308",
+   "group_name": "熏料"
+  },
+  {
+   "group_no": "0309",
+   "group_name": "动物用化妆品"
+  },
+  {
+   "group_no": "0310",
+   "group_name": "室内芳香剂"
+  },
+  {
+   "group_no": "0401",
+   "group_name": "工业用油及油脂，润滑油，润滑剂（不包括燃料用油）"
+  },
+  {
+   "group_no": "0402",
+   "group_name": "液体、气体燃料和照明燃料"
+  },
+  {
+   "group_no": "0403",
+   "group_name": "固体燃料"
+  },
+  {
+   "group_no": "0404",
+   "group_name": "工业用蜡"
+  },
+  {
+   "group_no": "0405",
+   "group_name": "照明用蜡烛和灯芯"
+  },
+  {
+   "group_no": "0406",
+   "group_name": "吸收、润湿和黏结灰尘用合成物"
+  },
+  {
+   "group_no": "0407",
+   "group_name": "能源"
+  }
+ ],
+ "5": [
+  {
+   "group_no": "0501",
+   "group_name": "药品，消毒剂，中药药材，药酒"
+  },
+  {
+   "group_no": "0502",
+   "group_name": "医用营养品，人用膳食补充剂，婴儿食品"
+  },
+  {
+   "group_no": "0503",
+   "group_name": "净化制剂"
+  },
+  {
+   "group_no": "0504",
+   "group_name": "兽药，动物用膳食补充剂"
+  },
+  {
+   "group_no": "0505",
+   "group_name": "杀虫剂，除莠剂，农药"
+  },
+  {
+   "group_no": "0506",
+   "group_name": "卫生用品，绷敷材料，医用保健袋"
+  },
+  {
+   "group_no": "0507",
+   "group_name": "填塞牙孔用料，牙科用蜡"
+  },
+  {
+   "group_no": "0508",
+   "group_name": "宠物尿布"
+  }
+ ],
+ "6": [
+  {
+   "group_no": "0601",
+   "group_name": "普通金属及其合金、板、各种型材（不包括焊接及铁路用金属材料）"
+  },
+  {
+   "group_no": "0602",
+   "group_name": "普通金属管及其配件"
+  },
+  {
+   "group_no": "0603",
+   "group_name": "金属建筑材料，可移动金属建筑物（不包括建筑小五金）"
+  },
+  {
+   "group_no": "0604",
+   "group_name": "铁路用金属材料"
+  },
+  {
+   "group_no": "0605",
+   "group_name": "非电气用缆索和金属线、网、带"
+  },
+  {
+   "group_no": "0606",
+   "group_name": "缆绳用非电气金属附件"
+  },
+  {
+   "group_no": "0607",
+   "group_name": "钉及标准紧固件"
+  },
+  {
+   "group_no": "0608",
+   "group_name": "家具及门窗的金属附件"
+  },
+  {
+   "group_no": "0609",
+   "group_name": "日用五金器具"
+  },
+  {
+   "group_no": "0610",
+   "group_name": "非电子锁"
+  },
+  {
+   "group_no": "0611",
+   "group_name": "保险箱柜"
+  },
+  {
+   "group_no": "0612",
+   "group_name": "金属器具，金属硬件（非机器零件）"
+  },
+  {
+   "group_no": "0613",
+   "group_name": "金属容器"
+  },
+  {
+   "group_no": "0614",
+   "group_name": "金属标牌"
+  },
+  {
+   "group_no": "0615",
+   "group_name": "动物用金属制品"
+  },
+  {
+   "group_no": "0616",
+   "group_name": "焊接用金属材料（不包括塑料焊丝）"
+  },
+  {
+   "group_no": "0617",
+   "group_name": "锚，停船用金属浮动船坞，金属下锚桩"
+  },
+  {
+   "group_no": "0618",
+   "group_name": "手，金属制身份鉴别手环"
+  },
+  {
+   "group_no": "0619",
+   "group_name": "（测气象或风力的）金属风标"
+  },
+  {
+   "group_no": "0620",
+   "group_name": "金属植物保护器"
+  },
+  {
+   "group_no": "0621",
+   "group_name": "捕野兽陷阱"
+  },
+  {
+   "group_no": "0622",
+   "group_name": "普通金属艺术品，青铜（艺术品）"
+  },
+  {
+   "group_no": "0623",
+   "group_name": "矿石，矿砂"
+  },
+  {
+   "group_no": "0624",
+   "group_name": "金属棺（埋葬用），金属棺材扣件，棺材用金属器材·"
+  }
+ ],
+ "7": [
+  {
+   "group_no": "0701",
+   "group_name": "农业用机械及部件（不包括小农具）"
+  },
+  {
+   "group_no": "0702",
+   "group_name": "渔牧业用机械及器具"
+  },
+  {
+   "group_no": "0703",
+   "group_name": "伐木、锯木、木材加工及火柴生产用机械及器具"
+  },
+  {
+   "group_no": "0704",
+   "group_name": "造纸及加工纸制品工业用机械及器具"
+  },
+  {
+   "group_no": "0705",
+   "group_name": "印刷工业用机械及器具"
+  },
+  {
+   "group_no": "0706",
+   "group_name": "纤维加工及纺织、针织工业用机械及部件"
+  },
+  {
+   "group_no": "0707",
+   "group_name": "印染工业用机械"
+  },
+  {
+   "group_no": "0708",
+   "group_name": "制茶工业用机械"
+  },
+  {
+   "group_no": "0709",
+   "group_name": "食品工业用机械及部件"
+  },
+  {
+   "group_no": "0710",
+   "group_name": "酿酒、饮料工业用机械"
+  },
+  {
+   "group_no": "0711",
+   "group_name": "烟草工业用机械"
+  },
+  {
+   "group_no": "0712",
+   "group_name": "皮革工业用机械"
+  },
+  {
+   "group_no": "0713",
+   "group_name": "缝纫、制鞋工业用机械"
+  },
+  {
+   "group_no": "0714",
+   "group_name": "自行车工业用设备"
+  },
+  {
+   "group_no": "0715",
+   "group_name": "陶瓷、砖、瓦制造机械"
+  },
+  {
+   "group_no": "0716",
+   "group_name": "工业用雕刻、打标机械"
+  },
+  {
+   "group_no": "0717",
+   "group_name": "制电池机械"
+  },
+  {
+   "group_no": "0718",
+   "group_name": "日用杂品加工机械"
+  },
+  {
+   "group_no": "0719",
+   "group_name": "制塘瓷机械"
+  },
+  {
+   "group_no": "0720",
+   "group_name": "制灯泡机械"
+  },
+  {
+   "group_no": "0721",
+   "group_name": "包装机械（不包括成套设备专用包装机械）"
+  },
+  {
+   "group_no": "0722",
+   "group_name": "民用煤加工机械"
+  },
+  {
+   "group_no": "0723",
+   "group_name": "厨房家用器具（不包括烹调、电气加热设备及厨房手工具）"
+  },
+  {
+   "group_no": "0724",
+   "group_name": "洗衣机"
+  },
+  {
+   "group_no": "0725",
+   "group_name": "制药工业用机械及部件"
+  },
+  {
+   "group_no": "0726",
+   "group_name": "橡胶、塑料工业机械"
+  },
+  {
+   "group_no": "0727",
+   "group_name": "玻璃工业用机械"
+  },
+  {
+   "group_no": "0728",
+   "group_name": "化肥设备"
+  },
+  {
+   "group_no": "0729",
+   "group_name": "其他化学工业用机械"
+  },
+  {
+   "group_no": "0730",
+   "group_name": "地质勘探、采矿、选矿用机械"
+  },
+  {
+   "group_no": "0731",
+   "group_name": "冶炼工业用设备"
+  },
+  {
+   "group_no": "0732",
+   "group_name": "石油开采、精炼工业用设备"
+  },
+  {
+   "group_no": "0733",
+   "group_name": "建筑、铁道、土木工程用机械"
+  },
+  {
+   "group_no": "0734",
+   "group_name": "起重运输机械"
+  },
+  {
+   "group_no": "0735",
+   "group_name": "锻压设备"
+  },
+  {
+   "group_no": "0736",
+   "group_name": "铸造机械"
+  },
+  {
+   "group_no": "0737",
+   "group_name": "蒸汽动力设备"
+  },
+  {
+   "group_no": "0738",
+   "group_name": "内燃动力设备"
+  },
+  {
+   "group_no": "0739",
+   "group_name": "风力、水力动力设备"
+  },
+  {
+   "group_no": "0740",
+   "group_name": "制办公用针钉机械"
+  },
+  {
+   "group_no": "0741",
+   "group_name": "制纽扣拉链机械"
+  },
+  {
+   "group_no": "0742",
+   "group_name": "切削机床，切削工具和其他金属加工机械"
+  },
+  {
+   "group_no": "0743",
+   "group_name": "非手动的手持工具"
+  },
+  {
+   "group_no": "0744",
+   "group_name": "静电、电子工业用设备"
+  },
+  {
+   "group_no": "0745",
+   "group_name": "光学工业用设备"
+  },
+  {
+   "group_no": "0746",
+   "group_name": "气体分离设备"
+  },
+  {
+   "group_no": "0747",
+   "group_name": "喷漆机具"
+  },
+  {
+   "group_no": "0748",
+   "group_name": "发电机，非陆地车辆用马达和引擎，马达和引擎零部件"
+  },
+  {
+   "group_no": "0749",
+   "group_name": "泵，阀，气体压缩机，鼓风机，液压元件，气动元件"
+  },
+  {
+   "group_no": "0750",
+   "group_name": "机器传动用联轴节，传动带及其他机器零部件"
+  },
+  {
+   "group_no": "0751",
+   "group_name": "焊接机械"
+  },
+  {
+   "group_no": "0752",
+   "group_name": "清洁、废物处理机械"
+  },
+  {
+   "group_no": "0753",
+   "group_name": "单一商品"
+  },
+  {
+   "group_no": "0754",
+   "group_name": "电镀设备"
+  }
+ ],
+ "8": [
+  {
+   "group_no": "0801",
+   "group_name": "手动研磨器具"
+  },
+  {
+   "group_no": "0802",
+   "group_name": "小农具（不包括农业、园艺用刀剪）"
+  },
+  {
+   "group_no": "0803",
+   "group_name": "林业、园艺用手工具"
+  },
+  {
+   "group_no": "0804",
+   "group_name": "畜牧业用手工具"
+  },
+  {
+   "group_no": "0805",
+   "group_name": "渔业用手工具"
+  },
+  {
+   "group_no": "0806",
+   "group_name": "理发工具，修指甲刀，文身器具"
+  },
+  {
+   "group_no": "0807",
+   "group_name": "非动力手工具（不包括刀、剪）"
+  },
+  {
+   "group_no": "0808",
+   "group_name": "非动力手工器具"
+  },
+  {
+   "group_no": "0809",
+   "group_name": "专业用手工具"
+  },
+  {
+   "group_no": "0810",
+   "group_name": "刀剪（不包括机械刀片，文具刀）"
+  },
+  {
+   "group_no": "0811",
+   "group_name": "除火器外的随身武器"
+  },
+  {
+   "group_no": "0812",
+   "group_name": "餐具刀、叉、匙"
+  },
+  {
+   "group_no": "0813",
+   "group_name": "手工具柄"
+  }
+ ],
+ "9": [
+  {
+   "group_no": "0901",
+   "group_name": "电子计算机及其外部设备"
+  },
+  {
+   "group_no": "0902",
+   "group_name": "记录、记数检测器"
+  },
+  {
+   "group_no": "0903",
+   "group_name": "其他办公用机械"
+  },
+  {
+   "group_no": "0904",
+   "group_name": "衡器"
+  },
+  {
+   "group_no": "0905",
+   "group_name": "量具"
+  },
+  {
+   "group_no": "0906",
+   "group_name": "信号器具"
+  },
+  {
+   "group_no": "0907",
+   "group_name": "通信导航设备"
+  },
+  {
+   "group_no": "0908",
+   "group_name": "音像设备"
+  },
+  {
+   "group_no": "0909",
+   "group_name": "摄影、电影用具及仪器"
+  },
+  {
+   "group_no": "0910",
+   "group_name": "测量仪器仪表，实验室用器具，电测量仪器，科学仪器"
+  },
+  {
+   "group_no": "0911",
+   "group_name": "光学仪器"
+  },
+  {
+   "group_no": "0912",
+   "group_name": "光电传输材料"
+  },
+  {
+   "group_no": "0913",
+   "group_name": "电器用晶体及碳素材料，电子、电气通用元件"
+  },
+  {
+   "group_no": "0914",
+   "group_name": "电器成套设备及控制装置"
+  },
+  {
+   "group_no": "0915",
+   "group_name": "非空气、非水处理用电离设备"
+  },
+  {
+   "group_no": "0916",
+   "group_name": "灭火器具"
+  },
+  {
+   "group_no": "0918",
+   "group_name": "工业用X光机械设备"
+  },
+  {
+   "group_no": "0919",
+   "group_name": "安全救护器具"
+  },
+  {
+   "group_no": "0920",
+   "group_name": "警报装置，电铃"
+  },
+  {
+   "group_no": "0922",
+   "group_name": "电池，充电器"
+  },
+  {
+   "group_no": "0923",
+   "group_name": "电影片，已曝光材料"
+  },
+  {
+   "group_no": "0924",
+   "group_name": "单一商品"
+  }
+ ],
+ "10": [
+  {
+   "group_no": "1001",
+   "group_name": "外科、医疗和兽医用仪器、器械、设备，不包括电子、核子、电疗、医疗用X光设备、"
+  },
+  {
+   "group_no": "1002",
+   "group_name": "牙科设备及器具"
+  },
+  {
+   "group_no": "1003",
+   "group_name": "医疗用电子、核子、电疗和X光设备"
+  },
+  {
+   "group_no": "1004",
+   "group_name": "医疗用辅助器具、设备和用品"
+  },
+  {
+   "group_no": "1005",
+   "group_name": "奶嘴，奶瓶"
+  },
+  {
+   "group_no": "1006",
+   "group_name": "性用品"
+  },
+  {
+   "group_no": "1007",
+   "group_name": "假肢，假发和假器官"
+  },
+  {
+   "group_no": "1008",
+   "group_name": "矫形矫正及助行用品"
+  },
+  {
+   "group_no": "1009",
+   "group_name": "缝合用材料"
+  },
+  {
+   "group_no": "1010",
+   "group_name": "单一商品"
+  },
+  {
+   "group_no": "1011",
+   "group_name": "眼镜及附件"
+  }
+ ],
+ "11": [
+  {
+   "group_no": "1101",
+   "group_name": "照明用设备、器具（不包括汽灯、油灯）"
+  },
+  {
+   "group_no": "1103",
+   "group_name": "汽灯，油灯"
+  },
+  {
+   "group_no": "1104",
+   "group_name": "烹调及民用电气加热设备（不包括厨房用手工用具，食品加工机器）"
+  },
+  {
+   "group_no": "1105",
+   "group_name": "制冷、冷藏设备（不包括冷藏车）"
+  },
+  {
+   "group_no": "1106",
+   "group_name": "干燥、通风、空调设备（包括冷暖房设备），气体净化设备·"
+  },
+  {
+   "group_no": "1107",
+   "group_name": "加温、蒸汽设备（包括工业用炉、锅炉，不包括机车锅炉、锅驼机锅炉、蒸汽机锅炉）"
+  },
+  {
+   "group_no": "1108",
+   "group_name": "供暖装置及水暖管件"
+  },
+  {
+   "group_no": "1109",
+   "group_name": "卫生设备（不包括盟洗室用具）"
+  },
+  {
+   "group_no": "1110",
+   "group_name": "消毒和净化设备"
+  },
+  {
+   "group_no": "1111",
+   "group_name": "小型取暖器"
+  },
+  {
+   "group_no": "1112",
+   "group_name": "不属别类的打火器具"
+  },
+  {
+   "group_no": "1113",
+   "group_name": "核能反应设备"
+  },
+  {
+   "group_no": "1114",
+   "group_name": "单一商品"
+  }
+ ],
+ "12": [
+  {
+   "group_no": "1201",
+   "group_name": "火车及其零部件"
+  },
+  {
+   "group_no": "1202",
+   "group_name": "汽车、电车、摩托车及其零部件（不包括轮胎）"
+  },
+  {
+   "group_no": "1203",
+   "group_name": "摩托车及其零部件（不包括轮胎）"
+  },
+  {
+   "group_no": "1204",
+   "group_name": "自行车、三轮车及其零部件（不包括轮胎）"
+  },
+  {
+   "group_no": "1205",
+   "group_name": "缆车，架空运输设备"
+  },
+  {
+   "group_no": "1206",
+   "group_name": "轮椅，手推车，儿童推车"
+  },
+  {
+   "group_no": "1207",
+   "group_name": "畜力车辆，雪撬"
+  },
+  {
+   "group_no": "1208",
+   "group_name": "轮胎及轮胎修理工具"
+  },
+  {
+   "group_no": "1209",
+   "group_name": "空用运载工具（不包括飞机轮胎）"
+  },
+  {
+   "group_no": "1210",
+   "group_name": "水用运载工具"
+  },
+  {
+   "group_no": "1211",
+   "group_name": "运载工具零部件"
+  }
+ ],
+ "13": [
+  {
+   "group_no": "1301",
+   "group_name": "火器，军火及子弹"
+  },
+  {
+   "group_no": "1302",
+   "group_name": "爆炸物"
+  },
+  {
+   "group_no": "1303",
+   "group_name": "烟火，爆竹"
+  },
+  {
+   "group_no": "1304",
+   "group_name": "个人防护用喷雾"
+  }
+ ],
+ "14": [
+  {
+   "group_no": "1401",
+   "group_name": "贵金属及其合金"
+  },
+  {
+   "group_no": "1402",
+   "group_name": "贵全属合和首饰合"
+  },
+  {
+   "group_no": "1403",
+   "group_name": "珠宝，首饰，宝石及贵金属制纪念品"
+  },
+  {
+   "group_no": "1404",
+   "group_name": "钟，表，计时器及其零部件"
+  },
+  {
+   "group_no": "1405",
+   "group_name": "宠物用首饰"
+  }
+ ],
+ "15": [
+  {
+   "group_no": "1501",
+   "group_name": "乐器"
+  },
+  {
+   "group_no": "1502",
+   "group_name": "乐器辅助用品及配件"
+  }
+ ],
+ "16": [
+  {
+   "group_no": "1601",
+   "group_name": "工业用纸"
+  },
+  {
+   "group_no": "1602",
+   "group_name": "技术用纸"
+  },
+  {
+   "group_no": "1603",
+   "group_name": "生活用纸"
+  },
+  {
+   "group_no": "1604",
+   "group_name": "纸板"
+  },
+  {
+   "group_no": "1605",
+   "group_name": "办公、日用纸制品"
+  },
+  {
+   "group_no": "1606",
+   "group_name": "印刷出版物"
+  },
+  {
+   "group_no": "1607",
+   "group_name": "照片，图片，图画"
+  },
+  {
+   "group_no": "1609",
+   "group_name": "纸及不属别类的塑料包装物品"
+  },
+  {
+   "group_no": "1610",
+   "group_name": "办公装订、切削用具"
+  },
+  {
+   "group_no": "1611",
+   "group_name": "办公文具（不包括笔，墨，印，胶水）"
+  },
+  {
+   "group_no": "1612",
+   "group_name": "墨，砚"
+  },
+  {
+   "group_no": "1613",
+   "group_name": "印章，印油"
+  },
+  {
+   "group_no": "1615",
+   "group_name": "办公或家庭用胶带或黏合剂"
+  },
+  {
+   "group_no": "1616",
+   "group_name": "办公室用绘图仪器，绘画仪器"
+  },
+  {
+   "group_no": "1617",
+   "group_name": "绘画用具（不包括绘图仪器，笔）"
+  },
+  {
+   "group_no": "1618",
+   "group_name": "打字机、誉写机、油印机及其附件（包括印刷铅字、印版）"
+  },
+  {
+   "group_no": "1619",
+   "group_name": "教学用具（不包括教学实验用仪器）"
+  },
+  {
+   "group_no": "1620",
+   "group_name": "室内模型物"
+  },
+  {
+   "group_no": "1621",
+   "group_name": "单一商品"
+  }
+ ],
+ "17": [
+  {
+   "group_no": "1701",
+   "group_name": "不属别类的橡胶，古塔胶，树胶"
+  },
+  {
+   "group_no": "1702",
+   "group_name": "非金属密封减震制品"
+  },
+  {
+   "group_no": "1703",
+   "group_name": "橡胶，树脂，纤维制品"
+  },
+  {
+   "group_no": "1704",
+   "group_name": "软管"
+  },
+  {
+   "group_no": "1705",
+   "group_name": "保温、隔热、隔音材料"
+  },
+  {
+   "group_no": "1706",
+   "group_name": "绝缘用材料及其制品"
+  },
+  {
+   "group_no": "1707",
+   "group_name": "包装、填充用材料（包括橡胶、塑料制品）"
+  },
+  {
+   "group_no": "1708",
+   "group_name": "单一商品"
+  }
+ ],
+ "18": [
+  {
+   "group_no": "1801",
+   "group_name": "皮革和人造皮革，裘皮"
+  },
+  {
+   "group_no": "1802",
+   "group_name": "不属别类的皮革、人造皮革制品，箱子及旅行袋，日用革制品"
+  },
+  {
+   "group_no": "1804",
+   "group_name": "雨伞及其部件"
+  },
+  {
+   "group_no": "1806",
+   "group_name": "动物用具"
+  },
+  {
+   "group_no": "1807",
+   "group_name": "肠衣"
+  }
+ ],
+ "19": [
+  {
+   "group_no": "1901",
+   "group_name": "木材"
+  },
+  {
+   "group_no": "1902",
+   "group_name": "土，沙，石，石料，灰泥，炉渣等建筑用料"
+  },
+  {
+   "group_no": "1903",
+   "group_name": "石膏"
+  },
+  {
+   "group_no": "1904",
+   "group_name": "水泥"
+  },
+  {
+   "group_no": "1905",
+   "group_name": "水泥预制构件"
+  },
+  {
+   "group_no": "1906",
+   "group_name": "建筑砖瓦"
+  },
+  {
+   "group_no": "1907",
+   "group_name": "非金属耐火材料及制品"
+  },
+  {
+   "group_no": "1908",
+   "group_name": "柏油，沥青及制品"
+  },
+  {
+   "group_no": "1909",
+   "group_name": "非金属建筑材料及构件（不包括水泥预制构件）"
+  },
+  {
+   "group_no": "1910",
+   "group_name": "非金属建筑物"
+  },
+  {
+   "group_no": "1911",
+   "group_name": "建筑用玻璃及玻璃材料"
+  },
+  {
+   "group_no": "1912",
+   "group_name": "建筑用涂层"
+  },
+  {
+   "group_no": "1913",
+   "group_name": "建筑用黏合料"
+  },
+  {
+   "group_no": "1914",
+   "group_name": "石、混凝土、大理石雕塑品"
+  },
+  {
+   "group_no": "1915",
+   "group_name": "棺墓碑"
+  }
+ ],
+ "20": [
+  {
+   "group_no": "2001",
+   "group_name": "家具"
+  },
+  {
+   "group_no": "2002",
+   "group_name": "非金属容器及附件"
+  },
+  {
+   "group_no": "2003",
+   "group_name": "不属别类的工业、建筑配件"
+  },
+  {
+   "group_no": "2004",
+   "group_name": "镜子、画框及部件"
+  },
+  {
+   "group_no": "2005",
+   "group_name": "不属别类的竹、藤、棕、草制品"
+  },
+  {
+   "group_no": "2006",
+   "group_name": "未加工或半加工的骨、角、牙、介及不属别类的工艺品"
+  },
+  {
+   "group_no": "2007",
+   "group_name": "非金属牌"
+  },
+  {
+   "group_no": "2008",
+   "group_name": "食品用塑料装饰品"
+  },
+  {
+   "group_no": "2009",
+   "group_name": "禽、畜等动物用制品"
+  },
+  {
+   "group_no": "2010",
+   "group_name": "非金属制身份鉴别手环"
+  },
+  {
+   "group_no": "2011",
+   "group_name": "非金属棺材及附件"
+  },
+  {
+   "group_no": "2012",
+   "group_name": "家具部件及非金属附件"
+  },
+  {
+   "group_no": "2013",
+   "group_name": "垫，枕"
+  },
+  {
+   "group_no": "2014",
+   "group_name": "非金属紧固件及门窗附件"
+  }
+ ],
+ "21": [
+  {
+   "group_no": "2101",
+   "group_name": "厨房炊事用具及容器"
+  },
+  {
+   "group_no": "2102",
+   "group_name": "不属别类的玻璃器皿"
+  },
+  {
+   "group_no": "2103",
+   "group_name": "瓷器，陶器（茶具，酒具除外）"
+  },
+  {
+   "group_no": "2104",
+   "group_name": "玻璃、瓷、陶、黏土工艺品"
+  },
+  {
+   "group_no": "2105",
+   "group_name": "茶具，酒具，咖啡具及饮水用具"
+  },
+  {
+   "group_no": "2106",
+   "group_name": "家庭日用及卫生器具"
+  },
+  {
+   "group_no": "2107",
+   "group_name": "梳子，刷子（不包括牙刷），制刷原料"
+  },
+  {
+   "group_no": "2108",
+   "group_name": "刷牙用具"
+  },
+  {
+   "group_no": "2109",
+   "group_name": "牙签"
+  },
+  {
+   "group_no": "2110",
+   "group_name": "化妆用具"
+  },
+  {
+   "group_no": "2111",
+   "group_name": "保温保冷用具"
+  },
+  {
+   "group_no": "2112",
+   "group_name": "家务用具"
+  },
+  {
+   "group_no": "2113",
+   "group_name": "未加工或半加工玻璃"
+  },
+  {
+   "group_no": "2114",
+   "group_name": "不属别类的动植物器具"
+  },
+  {
+   "group_no": "2115",
+   "group_name": "家用灭虫、灭鼠用具"
+  }
+ ],
+ "22": [
+  {
+   "group_no": "2201",
+   "group_name": "缆，绳，线，带"
+  },
+  {
+   "group_no": "2202",
+   "group_name": "网，遮篷，帐篷，防水油布，帆"
+  },
+  {
+   "group_no": "2203",
+   "group_name": "袋子，装卸、包装用物品"
+  },
+  {
+   "group_no": "2204",
+   "group_name": "衬垫填充材料（纸或纸板、橡胶、塑料制除外）"
+  },
+  {
+   "group_no": "2205",
+   "group_name": "纤维原料"
+  }
+ ],
+ "23": [
+  {
+   "group_no": "2301",
+   "group_name": "纺织用纱、丝"
+  },
+  {
+   "group_no": "2303",
+   "group_name": "毛线"
+  }
+ ],
+ "24": [
+  {
+   "group_no": "2401",
+   "group_name": "纺织品，布料"
+  },
+  {
+   "group_no": "2402",
+   "group_name": "特殊用织物"
+  },
+  {
+   "group_no": "2403",
+   "group_name": "纺织品壁挂"
+  },
+  {
+   "group_no": "2404",
+   "group_name": "毡及毡制品"
+  },
+  {
+   "group_no": "2405",
+   "group_name": "毛巾，浴巾，手帕"
+  },
+  {
+   "group_no": "2406",
+   "group_name": "床上用品"
+  },
+  {
+   "group_no": "2407",
+   "group_name": "室内遮盖物"
+  },
+  {
+   "group_no": "2409",
+   "group_name": "特殊用布"
+  },
+  {
+   "group_no": "2410",
+   "group_name": "纺织品制或塑料制旗"
+  },
+  {
+   "group_no": "2411",
+   "group_name": "寿衣"
+  }
+ ],
+ "25": [
+  {
+   "group_no": "2501",
+   "group_name": "衣物"
+  },
+  {
+   "group_no": "2502",
+   "group_name": "婴儿纺织用品"
+  },
+  {
+   "group_no": "2503",
+   "group_name": "特种运动服装"
+  },
+  {
+   "group_no": "2504",
+   "group_name": "不透水服装"
+  },
+  {
+   "group_no": "2505",
+   "group_name": "戏装"
+  },
+  {
+   "group_no": "2510",
+   "group_name": "手套（不包括特种手套）"
+  },
+  {
+   "group_no": "2511",
+   "group_name": "领带，围巾，披巾，面纱"
+  },
+  {
+   "group_no": "2512",
+   "group_name": "腰带，服装带"
+  },
+  {
+   "group_no": "2513",
+   "group_name": "单一商品"
+  }
+ ],
+ "26": [
+  {
+   "group_no": "2601",
+   "group_name": "花边，饰品及编带"
+  },
+  {
+   "group_no": "2602",
+   "group_name": "不属别类的服饰品，饰针"
+  },
+  {
+   "group_no": "2603",
+   "group_name": "纽扣，领钩扣，拉链"
+  },
+  {
+   "group_no": "2604",
+   "group_name": "假发，假胡须"
+  },
+  {
+   "group_no": "2605",
+   "group_name": "缝纫用具 (线除外)"
+  },
+  {
+   "group_no": "2606",
+   "group_name": "假花"
+  },
+  {
+   "group_no": "2607",
+   "group_name": "硬托衬骨"
+  },
+  {
+   "group_no": "2608",
+   "group_name": "修补纺织品用热黏胶片"
+  },
+  {
+   "group_no": "2609",
+   "group_name": "亚麻布标记用品"
+  },
+  {
+   "group_no": "2611",
+   "group_name": "单一商品"
+  }
+ ],
+ "27": [
+  {
+   "group_no": "2701",
+   "group_name": "地毯"
+  },
+  {
+   "group_no": "2702",
+   "group_name": "地席"
+  },
+  {
+   "group_no": "2703",
+   "group_name": "垫及其他可移动铺地板用品"
+  },
+  {
+   "group_no": "2704",
+   "group_name": "墙纸，非纺织品墙惟及非纺织品壁挂"
+  }
+ ],
+ "28": [
+  {
+   "group_no": "2801",
+   "group_name": "娱乐器械，娱乐物品"
+  },
+  {
+   "group_no": "2802",
+   "group_name": "玩具"
+  },
+  {
+   "group_no": "2803",
+   "group_name": "棋，牌及辅助器材"
+  },
+  {
+   "group_no": "2804",
+   "group_name": "球类及器材"
+  },
+  {
+   "group_no": "2805",
+   "group_name": "健身器材"
+  },
+  {
+   "group_no": "2806",
+   "group_name": "射箭运动器材"
+  },
+  {
+   "group_no": "2807",
+   "group_name": "体操、举重、田径、冰雪及属于本类的其他运动器材"
+  },
+  {
+   "group_no": "2808",
+   "group_name": "游泳池及跑道"
+  },
+  {
+   "group_no": "2809",
+   "group_name": "运动防护器具及冰鞋"
+  },
+  {
+   "group_no": "2810",
+   "group_name": "圣诞树用的装饰品"
+  },
+  {
+   "group_no": "2811",
+   "group_name": "钓具"
+  },
+  {
+   "group_no": "2812",
+   "group_name": "单一商品"
+  }
+ ],
+ "29": [
+  {
+   "group_no": "2901",
+   "group_name": "肉，非活的家禽！"
+  },
+  {
+   "group_no": "2902",
+   "group_name": "非活水产品"
+  },
+  {
+   "group_no": "2903",
+   "group_name": "罐头食品（软包装食品不包括在内，随原料制成品归组）"
+  },
+  {
+   "group_no": "2904",
+   "group_name": "腌渍、干制水果及果蔬制零食小吃"
+  },
+  {
+   "group_no": "2905",
+   "group_name": "加工过的蔬菜"
+  },
+  {
+   "group_no": "2906",
+   "group_name": "蛋品"
+  },
+  {
+   "group_no": "2907",
+   "group_name": "奶及乳制品"
+  },
+  {
+   "group_no": "2908",
+   "group_name": "食用油脂"
+  },
+  {
+   "group_no": "2910",
+   "group_name": "食用果胶"
+  },
+  {
+   "group_no": "2911",
+   "group_name": "加工过的坚果"
+  },
+  {
+   "group_no": "2912",
+   "group_name": "菌类干制品"
+  },
+  {
+   "group_no": "2913",
+   "group_name": "食物蛋白，豆腐制品"
+  },
+  {
+   "group_no": "2914",
+   "group_name": "肠衣"
+  }
+ ],
+ "30": [
+  {
+   "group_no": "3001",
+   "group_name": "咖啡，咖啡代用品，可可"
+  },
+  {
+   "group_no": "3002",
+   "group_name": "茶，茶饮料"
+  },
+  {
+   "group_no": "3004",
+   "group_name": "糖果，南糖，糖"
+  },
+  {
+   "group_no": "3005",
+   "group_name": "蜂蜜，蜂王浆等营养食品"
+  },
+  {
+   "group_no": "3006",
+   "group_name": "面包，糕点"
+  },
+  {
+   "group_no": "3007",
+   "group_name": "方便食品"
+  },
+  {
+   "group_no": "3008",
+   "group_name": "米，面粉（包括五谷杂粮）"
+  },
+  {
+   "group_no": "3009",
+   "group_name": "面条及米面制品"
+  },
+  {
+   "group_no": "3010",
+   "group_name": "谷物膨化食品"
+  },
+  {
+   "group_no": "3011",
+   "group_name": "豆粉，食用预制面筋"
+  },
+  {
+   "group_no": "3012",
+   "group_name": "食用淀粉及其制品"
+  },
+  {
+   "group_no": "3013",
+   "group_name": "食用冰，冰制品"
+  },
+  {
+   "group_no": "3014",
+   "group_name": "食盐"
+  },
+  {
+   "group_no": "3015",
+   "group_name": "酱油，醋"
+  },
+  {
+   "group_no": "3016",
+   "group_name": "芥末，味精，沙司，酱等调味品"
+  },
+  {
+   "group_no": "3017",
+   "group_name": "酵母"
+  },
+  {
+   "group_no": "3018",
+   "group_name": "食用香精，香料"
+  },
+  {
+   "group_no": "3019",
+   "group_name": "单一商品"
+  }
+ ],
+ "31": [
+  {
+   "group_no": "3101",
+   "group_name": "未加工的林业产品"
+  },
+  {
+   "group_no": "3102",
+   "group_name": "未加工的谷物及农产品"
+  },
+  {
+   "group_no": "3103",
+   "group_name": "花卉，草本植物"
+  },
+  {
+   "group_no": "3104",
+   "group_name": "活动物"
+  },
+  {
+   "group_no": "3105",
+   "group_name": "未加工的水果及干果"
+  },
+  {
+   "group_no": "3106",
+   "group_name": "新鲜蔬菜"
+  },
+  {
+   "group_no": "3107",
+   "group_name": "种子"
+  },
+  {
+   "group_no": "3108",
+   "group_name": "动物饲料"
+  },
+  {
+   "group_no": "3109",
+   "group_name": "麦芽"
+  },
+  {
+   "group_no": "3110",
+   "group_name": "动物栖息用干草等制品"
+  }
+ ],
+ "32": [
+  {
+   "group_no": "3201",
+   "group_name": "啤酒"
+  },
+  {
+   "group_no": "3202",
+   "group_name": "不含酒精饮料"
+  },
+  {
+   "group_no": "3203",
+   "group_name": "糖浆及其他供饮料用的制剂"
+  }
+ ],
+ "33": [
+  {
+   "group_no": "3301",
+   "group_name": "含酒精的饮料（啤酒除外）"
+  }
+ ],
+ "34": [
+  {
+   "group_no": "3401",
+   "group_name": "烟草及其制品"
+  },
+  {
+   "group_no": "3402",
+   "group_name": "烟具"
+  },
+  {
+   "group_no": "3403",
+   "group_name": "火柴"
+  },
+  {
+   "group_no": "3404",
+   "group_name": "吸烟用打火机"
+  },
+  {
+   "group_no": "3405",
+   "group_name": "烟纸，过滤嘴"
+  },
+  {
+   "group_no": "3406",
+   "group_name": "香烟用调味品"
+  },
+  {
+   "group_no": "3407",
+   "group_name": "电子烟及其部件"
+  }
+ ],
+ "35": [
+  {
+   "group_no": "3501",
+   "group_name": "广告"
+  },
+  {
+   "group_no": "3502",
+   "group_name": "工商管理辅助业"
+  },
+  {
+   "group_no": "3503",
+   "group_name": "为他人推销"
+  },
+  {
+   "group_no": "3504",
+   "group_name": "人事管理辅助业"
+  },
+  {
+   "group_no": "3505",
+   "group_name": "商业企业迁移"
+  },
+  {
+   "group_no": "3506",
+   "group_name": "办公事务"
+  },
+  {
+   "group_no": "3507",
+   "group_name": "财会"
+  },
+  {
+   "group_no": "3508",
+   "group_name": "单一服务"
+  },
+  {
+   "group_no": "3509",
+   "group_name": "药品、医疗用品零售或批发服务"
+  }
+ ],
+ "36": [
+  {
+   "group_no": "3601",
+   "group_name": "保险"
+  },
+  {
+   "group_no": "3602",
+   "group_name": "金融事务"
+  },
+  {
+   "group_no": "3603",
+   "group_name": "珍品估价"
+  },
+  {
+   "group_no": "3604",
+   "group_name": "不动产事务"
+  },
+  {
+   "group_no": "3605",
+   "group_name": "海关经纪"
+  },
+  {
+   "group_no": "3606",
+   "group_name": "担保"
+  },
+  {
+   "group_no": "3607",
+   "group_name": "慈善募捐"
+  },
+  {
+   "group_no": "3608",
+   "group_name": "受托管理"
+  },
+  {
+   "group_no": "3609",
+   "group_name": "典当"
+  }
+ ],
+ "37": [
+  {
+   "group_no": "3701",
+   "group_name": "建设、维修信息服务"
+  },
+  {
+   "group_no": "3702",
+   "group_name": "建筑工程服务"
+  },
+  {
+   "group_no": "3703",
+   "group_name": "开采服务"
+  },
+  {
+   "group_no": "3704",
+   "group_name": "建筑物装饰修理服务"
+  },
+  {
+   "group_no": "3705",
+   "group_name": "供暖设备的安装与修理"
+  },
+  {
+   "group_no": "3706",
+   "group_name": "机械、电器设备的安装与修理"
+  },
+  {
+   "group_no": "3707",
+   "group_name": "陆地机械车辆维修"
+  },
+  {
+   "group_no": "3708",
+   "group_name": "飞机维修"
+  },
+  {
+   "group_no": "3709",
+   "group_name": "船只建造和维修服务"
+  },
+  {
+   "group_no": "3710",
+   "group_name": "影视器材维修"
+  },
+  {
+   "group_no": "3711",
+   "group_name": "钟表修理"
+  },
+  {
+   "group_no": "3712",
+   "group_name": "保险装置的维修"
+  },
+  {
+   "group_no": "3713",
+   "group_name": "特殊处理服务"
+  },
+  {
+   "group_no": "3714",
+   "group_name": "轮胎维修服务"
+  },
+  {
+   "group_no": "3715",
+   "group_name": "家具的修复、保养"
+  },
+  {
+   "group_no": "3716",
+   "group_name": "衣服、皮革的修补、保护、洗涤服务"
+  },
+  {
+   "group_no": "3717",
+   "group_name": "杀菌，灭虫，消毒服务"
+  },
+  {
+   "group_no": "3718",
+   "group_name": "单一服务"
+  }
+ ],
+ "38": [
+  {
+   "group_no": "3801",
+   "group_name": "进行播放无线电或电视节目的服务"
+  },
+  {
+   "group_no": "3802",
+   "group_name": "通信服务"
+  }
+ ],
+ "39": [
+  {
+   "group_no": "3901",
+   "group_name": "运输及运输前的包装服务"
+  },
+  {
+   "group_no": "3902",
+   "group_name": "水上运输及相关服务"
+  },
+  {
+   "group_no": "3903",
+   "group_name": "陆地运输"
+  },
+  {
+   "group_no": "3904",
+   "group_name": "空中运输"
+  },
+  {
+   "group_no": "3905",
+   "group_name": "其他运输及相关服务"
+  },
+  {
+   "group_no": "3906",
+   "group_name": "货物的储藏"
+  },
+  {
+   "group_no": "3907",
+   "group_name": "潜水工具出租"
+  },
+  {
+   "group_no": "3908",
+   "group_name": "供水电气服务"
+  },
+  {
+   "group_no": "3909",
+   "group_name": "水闸管理服务"
+  },
+  {
+   "group_no": "3910",
+   "group_name": "投递服务"
+  },
+  {
+   "group_no": "3911",
+   "group_name": "旅行安排"
+  },
+  {
+   "group_no": "3912",
+   "group_name": "单一服务"
+  }
+ ],
+ "40": [
+  {
+   "group_no": "4001",
+   "group_name": "综合加工及提供信息服务"
+  },
+  {
+   "group_no": "4002",
+   "group_name": "金属材料处理或加工服务"
+  },
+  {
+   "group_no": "4003",
+   "group_name": "纺织品化学处理或加工服务"
+  },
+  {
+   "group_no": "4004",
+   "group_name": "木材加工服务"
+  },
+  {
+   "group_no": "4005",
+   "group_name": "纸张加工服务"
+  },
+  {
+   "group_no": "4006",
+   "group_name": "玻璃加工服务"
+  },
+  {
+   "group_no": "4007",
+   "group_name": "陶器加工服务"
+  },
+  {
+   "group_no": "4008",
+   "group_name": "食物、饮料加工服务"
+  },
+  {
+   "group_no": "4009",
+   "group_name": "剥制加工服务"
+  },
+  {
+   "group_no": "4010",
+   "group_name": "皮革、服装加工服务"
+  },
+  {
+   "group_no": "4011",
+   "group_name": "影像加工处理服务"
+  },
+  {
+   "group_no": "4012",
+   "group_name": "废物处理服务"
+  },
+  {
+   "group_no": "4013",
+   "group_name": "空气调节服务"
+  },
+  {
+   "group_no": "4014",
+   "group_name": "水处理服务"
+  },
+  {
+   "group_no": "4015",
+   "group_name": "单一服务"
+  },
+  {
+   "group_no": "4016",
+   "group_name": "船只定制生产服务"
+  },
+  {
+   "group_no": "4017",
+   "group_name": "航空器定制生产服务"
+  }
+ ],
+ "41": [
+  {
+   "group_no": "4101",
+   "group_name": "教育"
+  },
+  {
+   "group_no": "4102",
+   "group_name": "组织和安排教育、文化、娱乐等活动"
+  },
+  {
+   "group_no": "4103",
+   "group_name": "图书馆服务"
+  },
+  {
+   "group_no": "4104",
+   "group_name": "出版服务"
+  },
+  {
+   "group_no": "4105",
+   "group_name": "文娱、体育活动的服务"
+  },
+  {
+   "group_no": "4107",
+   "group_name": "单一服务"
+  }
+ ],
+ "42": [
+  {
+   "group_no": "4209",
+   "group_name": "提供科学技术研究服务"
+  },
+  {
+   "group_no": "4210",
+   "group_name": "提供地质调查、研究、开发服务"
+  },
+  {
+   "group_no": "4211",
+   "group_name": "提供化学研究服务"
+  },
+  {
+   "group_no": "4212",
+   "group_name": "提供生物学、医学研究服务"
+  },
+  {
+   "group_no": "4213",
+   "group_name": "提供气象情报服务"
+  },
+  {
+   "group_no": "4214",
+   "group_name": "提供测试服务"
+  },
+  {
+   "group_no": "4216",
+   "group_name": "外观设计服务"
+  },
+  {
+   "group_no": "4217",
+   "group_name": "建筑物的设计、咨询服务"
+  },
+  {
+   "group_no": "4218",
+   "group_name": "服装设计服务"
+  },
+  {
+   "group_no": "4220",
+   "group_name": "计算机编程及相关服务"
+  },
+  {
+   "group_no": "4224",
+   "group_name": "提供艺术品鉴定服务"
+  },
+  {
+   "group_no": "4227",
+   "group_name": "单一服务"
+  }
+ ],
+ "43": [
+  {
+   "group_no": "4301",
+   "group_name": "提供餐饮，住宿服务"
+  },
+  {
+   "group_no": "4302",
+   "group_name": "提供房屋设施的服务"
+  },
+  {
+   "group_no": "4303",
+   "group_name": "养老院"
+  },
+  {
+   "group_no": "4304",
+   "group_name": "托儿服务"
+  },
+  {
+   "group_no": "4305",
+   "group_name": "为动物提供食宿"
+  },
+  {
+   "group_no": "4306",
+   "group_name": "单一服务"
+  }
+ ],
+ "44": [
+  {
+   "group_no": "4401",
+   "group_name": "医疗服务"
+  },
+  {
+   "group_no": "4402",
+   "group_name": "卫生、美容服务"
+  },
+  {
+   "group_no": "4403",
+   "group_name": "为动物提供服务"
+  },
+  {
+   "group_no": "4404",
+   "group_name": "农业、水产养殖、园艺和林业服务"
+  },
+  {
+   "group_no": "4405",
+   "group_name": "单一服务"
+  }
+ ],
+ "45": [
+  {
+   "group_no": "4501",
+   "group_name": "安全服务"
+  },
+  {
+   "group_no": "4502",
+   "group_name": "提供人员服务"
+  },
+  {
+   "group_no": "4503",
+   "group_name": "提供服饰服务"
+  },
+  {
+   "group_no": "4504",
+   "group_name": "殡仪服务"
+  },
+  {
+   "group_no": "4505",
+   "group_name": "单一服务"
+  },
+  {
+   "group_no": "4506",
+   "group_name": "法律服务"
+  }
+ ],
+ "4": [
+  {
+   "group_no": "0402",
+   "group_name": "液体、气体燃料和照明燃料"
+  },
+  {
+   "group_no": "0405",
+   "group_name": "照明用蜡烛和灯芯"
+  },
+  {
+   "group_no": "0401",
+   "group_name": "工业用油及油脂，润滑油，润滑剂（不包括燃料用油）"
+  },
+  {
+   "group_no": "0403",
+   "group_name": "固体燃料"
+  },
+  {
+   "group_no": "0404",
+   "group_name": "工业用蜡"
+  },
+  {
+   "group_no": "0406",
+   "group_name": "吸收、润湿和黏结灰尘用合成物"
+  },
+  {
+   "group_no": "0407",
+   "group_name": "能源"
+  }
+ ]
+}
