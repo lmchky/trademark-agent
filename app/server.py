@@ -26,7 +26,16 @@ from urllib.parse import urlparse, parse_qs
 # 打包成 exe 后以 exe 所在目录为根，源码运行时以项目根为根
 ROOT = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) \
     else Path(__file__).resolve().parent.parent
-VENV = ROOT / ".venv310" / "Scripts" / "python.exe"
+def _find_python() -> Path:
+    """优先用项目自带的虚拟环境，没有就退回当前解释器。"""
+    for name in (".venv310", ".venv"):
+        p = ROOT / name / "Scripts" / "python.exe"
+        if p.exists():
+            return p
+    return Path(sys.executable)
+
+
+VENV = _find_python()
 RUNS = ROOT / "data" / "runs"
 CASES = ROOT / "data" / "cases"
 APP = ROOT / "app"
