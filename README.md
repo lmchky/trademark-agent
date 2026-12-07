@@ -41,7 +41,7 @@ copy .env.example .env
 notepad .env
 ```
 
-填自己的 DeepSeek key。`.env` 已在 `.gitignore` 里，不会进仓库。
+填自己的 DeepSeek key。
 
 ### 数据
 
