@@ -1,0 +1,34 @@
+# ---------- 环境与构建 ----------
+.venv/
+.venv310/
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+*.exe
+*.egg-info/
+
+# ---------- 密钥 ----------
+# 真实密钥只留在本地，模板见 .env.example
+.env
+.env.*
+!.env.example
+
+# ---------- 数据 ----------
+# 案件档案、检索结果、缩略图、报告、任务记录都含客户与商标信息，
+# 不进仓库。知识库里只保留纯规则的 markdown。
+data/*
+!data/knowledge/
+data/knowledge/*
+!data/knowledge/rules/
+!data/knowledge/rules/**
+!data/knowledge/manifest.json
+
+# ---------- 一次性诊断脚本 ----------
+# 下划线开头的是抓取 / 登录 / 探测用的一次性脚本，含账号与本地路径
+scripts/_*.py
+
+# ---------- 运行产物 ----------
+*.log
+*.tmp

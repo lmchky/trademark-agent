@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>商标注册建议书工作台</title>
+<style>
+  :root{
+    --ink:#16202E; --sub:#6B7789; --line:#E4E9F0; --bg:#F4F6FA;
+    --brand:#FF7A1A; --brand-d:#E86800; --err:#C0392B; --ok:#0E9F6E;
+    --navy:#0E1A2B; --navy2:#1B2E4A;
+    --card-sh:0 1px 2px rgba(14,26,43,.05),0 10px 28px -16px rgba(14,26,43,.20);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+  header{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 100%);
+    padding:15px 26px;display:flex;align-items:center;gap:13px;
+    border-bottom:2px solid var(--brand)}
+  header .logo{width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(135deg,#FF8A32,#FF6A00);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:16px;letter-spacing:1px}
+  header h1{font-size:17px;margin:0;font-weight:650;color:#fff;letter-spacing:.3px}
+  header .hint{display:block;font-size:12px;color:#93A4BC;margin-top:1px}
+  header .brandline{margin-left:auto;font-size:11.5px;color:#7C8FA8;
+    border:1px solid #2A3E5C;border-radius:20px;padding:3px 12px}
+  .wrap{max-width:1220px;margin:0 auto;padding:22px;display:grid;
+    grid-template-columns:400px 1fr;gap:20px;align-items:start}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;
+    box-shadow:var(--card-sh)}
+  .card h2{font-size:12.5px;margin:0 0 14px;color:var(--sub);font-weight:600;
+    letter-spacing:.5px}
+  label{display:block;font-size:13px;color:var(--sub);margin:0 0 6px}
+  input[type=text],textarea{width:100%;border:1px solid #cfd6de;border-radius:7px;
+    padding:10px 12px;font:inherit;font-size:14px;color:var(--ink);background:#fff}
+  input[type=text]:focus,textarea:focus{outline:none;border-color:var(--brand);
+    box-shadow:0 0 0 3px rgba(26,95,180,.1)}
+  textarea{resize:vertical;min-height:200px;line-height:1.6}
+  .field{margin-bottom:16px}
+  .tip{font-size:12px;color:var(--sub);margin-top:6px;line-height:1.5}
+  .tip b{color:#8a5a00;font-weight:600}
+  .check{display:flex;gap:9px;align-items:flex-start;margin:4px 0 18px;font-size:13px}
+  .check input{margin-top:4px;width:15px;height:15px;accent-color:var(--brand)}
+  button.primary{width:100%;background:linear-gradient(135deg,#FF8A32,#FF6A00);
+    color:#fff;border:0;border-radius:10px;padding:13px;font:inherit;font-size:15px;
+    font-weight:600;cursor:pointer;box-shadow:0 8px 18px -10px rgba(255,106,0,.75)}
+  button.primary:hover{filter:brightness(1.06)}
+  button.primary:disabled{background:#C9D2DE;box-shadow:none;cursor:not-allowed}
+  button.ghost{background:#fff;border:1px solid #D5DCE5;border-radius:8px;
+    padding:9px 16px;font:inherit;font-size:13.5px;cursor:pointer;color:var(--ink)}
+  button.ghost:hover{border-color:var(--brand);color:var(--brand-d)}
+  .steps{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+  .pill{font-size:11.5px;padding:4px 9px;border-radius:20px;background:#EEF2F7;
+    color:#7A8593;border:1px solid transparent}
+  .pill.on{background:#FFF1E6;color:var(--brand-d);border-color:#FFD3B0;font-weight:600}
+  .pill.ok{background:#FFF1E6;color:#D95E00;border-color:#FFD3B0}
+  .pill.err{background:#FDECEB;color:var(--err);border-color:#F6C9C5}
+  #log{font:12.5px/1.75 ui-monospace,Consolas,monospace;background:#0B1420;
+    color:#C2CFE0;border-radius:10px;padding:14px;height:340px;overflow:auto;
+    white-space:pre-wrap;word-break:break-all;border:1px solid #1B2E4A}
+  #log .t{color:#66707c}
+  #log .ok{color:#6ddba0}
+  #log .warn{color:#e3b341}
+  #log .err{color:#ff8b82}
+  #log .dim{color:#7d8894}
+  #log .out{color:#a9b8c8}
+  .result{display:none;margin-top:20px}
+  .result.on{display:block}
+  .headline{display:flex;justify-content:space-between;align-items:center;
+    gap:14px;flex-wrap:wrap;margin-bottom:16px}
+  .headline h3{margin:0;font-size:16px}
+  .preview{border-top:1px solid var(--line);padding-top:16px;max-height:640px;overflow:auto}
+  .preview h1{font-size:20px;text-align:center;margin:6px 0 18px}
+  .preview h2{font-size:15.5px;margin:22px 0 8px;padding:2px 0 6px 10px;
+    border-bottom:1px solid var(--line);border-left:3px solid var(--brand)}
+  .preview h3{font-size:14px;margin:16px 0 6px;color:#243044}
+  .preview p{margin:7px 0}
+  .preview ul{margin:6px 0;padding-left:20px}
+  .preview li{margin:3px 0}
+  .preview blockquote{margin:8px 0;padding:7px 12px;background:#FFF8F2;
+    border-left:3px solid #FFCDA8;color:#5A6472;font-size:13px}
+  .preview table{border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}
+  .preview th,.preview td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+  .preview th{background:#FFF6EE;font-weight:600}
+  .preview code{background:#f0f2f5;padding:1px 5px;border-radius:4px;font-size:12.5px}
+  .err-box{background:#fdeceb;border:1px solid #f6c9c5;color:var(--err);
+    border-radius:8px;padding:12px 14px;font-size:13.5px;margin-bottom:14px}
+  .muted{color:var(--sub);font-size:12.5px}
+  .hitem{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;
+    border-radius:7px;cursor:pointer;font-size:13px;align-items:center}
+  .hitem:hover{background:#F6F9FD}
+  .hitem.on{background:#FFF3E9;box-shadow:inset 3px 0 0 var(--brand)}
+  .hitem .nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;
+    white-space:nowrap;display:flex;align-items:center;gap:6px}
+  .hitem .tm{color:var(--sub);font-size:11.5px;flex-shrink:0}
+  .badge{font-size:10.5px;padding:1px 6px;border-radius:10px;font-weight:500}
+  .b-ok{background:#FFF1E6;color:#D95E00}
+  .b-block{background:#FDECEB;color:var(--err)}
+  .b-err{background:#F7E9E8;color:var(--err)}
+  .b-run{background:#FFF1E6;color:#D95E00}
+  .askbox{margin:14px 0 16px;padding:14px 16px;border:1px solid #f0d8a8;
+          background:#fffaf0;border-radius:10px}
+  .askhead{font-size:13px;color:#8a6320;margin-bottom:12px;line-height:1.6}
+  .askrow{display:flex;align-items:center;gap:12px;padding:8px 0;
+          border-top:1px dashed #ecdcc0}
+  .askrow:first-of-type{border-top:none}
+  .askq{flex:1;font-size:13px;color:#333;line-height:1.5}
+  .askbtns{display:flex;gap:6px;flex:0 0 auto}
+  .mini{border:1px solid var(--line);background:#fff;color:#555;border-radius:6px;
+        padding:4px 12px;font-size:12px;cursor:pointer}
+  .mini:hover{border-color:var(--brand);color:var(--brand)}
+  .mini.sel{background:var(--brand);border-color:var(--brand);color:#fff}
+  .mini.sel.no{background:#b4403c;border-color:#b4403c}
+  .thumb{width:54px;height:54px;object-fit:contain;vertical-align:middle;
+         border:1px solid var(--line);border-radius:4px;background:#fff}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">标</div>
+  <div>
+    <h1>商标建议书工作台</h1>
+    <span class="hint">填商标名 + 业务描述，出一份能直接给客户的建议书</span>
+  </div>
+  <div class="brandline">内部工具</div>
+</header>
+
+<div class="wrap">
+  <div>
+  <form class="card" id="form" onsubmit="return false">
+    <h2>案件输入</h2>
+    <div class="field">
+      <label>商标名</label>
+      <input type="text" id="name" placeholder="例如：权星盾" autocomplete="off">
+    </div>
+    <div class="field">
+      <label>业务描述</label>
+      <textarea id="brief" placeholder="写清这几件事，判类准确率会明显提高：&#10;1) 自己是谁：生产商 / 服务商 / 平台 / 代理商&#10;2) 卖什么、做什么：具体产品品类或服务内容&#10;3) 卖给谁：终端消费者 / 企业客户 / 加盟商&#10;4) 有没有：线上平台、加盟招商、授权他人使用、软件交付"></textarea>
+      <div class="tip">写得越具体越好。<b>只写「做化妆品」会漏类</b>，写成「自己做护肤品和洗护，电商销售，也招加盟商」就能覆盖 3 类 + 35 类。</div>
+    </div>
+    <div class="check">
+      <input type="checkbox" id="agency">
+      <label for="agency" style="margin:0;color:var(--ink);font-size:13px">
+        申请人是商标代理机构
+        <span class="muted">勾了会按商标法第 25 条检查——代理公司只能报 45 类的代理服务，其他类别一律报不了。</span>
+      </label>
+    </div>
+
+    <div class="check">
+      <input type="checkbox" id="search" checked>
+      <label for="search" style="margin:0;color:var(--ink);font-size:13px">
+        联网查在先近似商标
+        <span class="muted">需要 Edge 已登录商标局（调试端口 9222）。不勾也能出报告，成功率标「尚未检索」。</span>
+      </label>
+    </div>
+    <button class="primary" id="go">生成建议书</button>
+    <div class="tip" id="formerr" style="color:var(--err);display:none;margin-top:10px"></div>
+  </form>
+
+    <div class="card" style="margin-top:20px">
+      <h2>最近做过的</h2>
+      <div id="hist"><span class="muted">还没有记录</span></div>
+    </div>
+  </div>
+
+  <div>
+    <div class="card">
+      <h2>执行进度</h2>
+      <div class="steps" id="pills">
+        <span class="pill" data-i="1">1 名称核对</span>
+        <span class="pill" data-i="2">2 建档</span>
+        <span class="pill" data-i="3">3 判类</span>
+        <span class="pill" data-i="4">4 检索</span>
+        <span class="pill" data-i="5">5 选品</span>
+        <span class="pill" data-i="6">6 风险</span>
+        <span class="pill" data-i="7">7 出报告</span>
+      </div>
+      <div id="log"><span class="t">等待提交…</span></div>
+    </div>
+
+    <div class="card result" id="result">
+      <div class="headline">
+        <h3 id="rname">建议书</h3>
+        <div style="display:flex;gap:8px">
+          <button class="ghost" id="dl">下载 Word</button>
+          <button class="ghost" id="toggle">隐藏预览</button>
+        </div>
+      </div>
+      <div class="err-box" id="errbox" style="display:none"></div>
+      <div class="askbox" id="askbox" style="display:none"></div>
+      <div class="preview" id="preview"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+var $ = function(s){ return document.querySelector(s); };
+var jid = null, timer = null, shown = 0, previewOn = true;
+
+$('#go').onclick = async function(){
+  var name = $('#name').value.trim();
+  var brief = $('#brief').value.trim();
+  var err = $('#formerr');
+  err.style.display = 'none';
+  if (!name) { err.textContent = '请填商标名'; err.style.display = 'block'; return; }
+  if (brief.length < 15) { err.textContent = '业务描述太短，至少写清做什么、卖给谁'; err.style.display = 'block'; return; }
+
+  $('#go').disabled = true;
+  $('#go').textContent = '生成中…';
+  $('#result').classList.remove('on');
+  $('#log').innerHTML = '';
+  $('#askbox').style.display = 'none';
+  shown = 0;
+  document.querySelectorAll('.pill').forEach(function(p){ p.className = 'pill'; });
+
+  try {
+    var r = await fetch('/api/run', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({name: name, brief: brief,
+                            search: $('#search').checked,
+                            agency: $('#agency').checked})
+    });
+    var d = await r.json();
+    if (!r.ok) throw new Error(d.error || '提交失败');
+    jid = d.jid;
+    poll();
+  } catch (e) {
+    appendLog({t:'--:--:--', msg: e.message, level:'err'});
+    $('#go').disabled = false;
+    $('#go').textContent = '生成建议书';
+  }
+};
+
+function appendLog(l){
+  var box = $('#log');
+  var div = document.createElement('div');
+  var t = document.createElement('span');
+  t.className = 't';
+  t.textContent = l.t + ' ';
+  div.appendChild(t);
+  var b = document.createElement('span');
+  b.className = l.level || 'out';
+  b.textContent = l.msg;
+  div.appendChild(b);
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+}
+
+function paintSteps(step, status){
+  document.querySelectorAll('.pill').forEach(function(p){
+    var i = +p.dataset.i;
+    if (status === 'done') { p.className = 'pill ok'; return; }
+    if (status === 'blocked') {
+      p.className = (i === 1) ? 'pill err' : 'pill';
+      return;
+    }
+    if (i < step.idx) p.className = 'pill ok';
+    else if (i === step.idx) p.className = 'pill ' + (status === 'error' ? 'err' : 'on');
+    else p.className = 'pill';
+  });
+}
+
+async function poll(){
+  clearTimeout(timer);
+  try {
+    var r = await fetch('/api/status?jid=' + jid);
+    if (!r.ok) throw new Error('任务丢失');
+    var d = await r.json();
+    var logs = d.log || [];
+    for (; shown < logs.length; shown++) appendLog(logs[shown]);
+    paintSteps(d.step || {idx:0}, d.status);
+
+    if (d.status === 'done' || d.status === 'blocked') {
+      $('#go').disabled = false;
+      $('#go').textContent = '再生成一份';
+      loadHistory();
+      if (d.status === 'blocked') {
+        $('#rname').textContent = (d.name || '') + ' · 名称初步意见（未通过）';
+        $('#errbox').textContent =
+          '这个名字存在《商标法》上的绝对障碍，流程已停在这里——' +
+          '没有排类别，也没有做近似检索，因为报哪一类都过不了。下面是改名建议。';
+        $('#errbox').style.display = 'block';
+      } else {
+        $('#rname').textContent = (d.name || '') + ' · 商标注册建议书';
+        $('#errbox').style.display = 'none';
+      }
+      $('#result').classList.add('on');
+      renderAsks(d.asks);
+      await loadMd();
+      return;
+    }
+    if (d.status === 'error') {
+      appendLog({t:'--:--:--', msg:'失败：' + (d.error || '未知'), level:'err'});
+      $('#errbox').textContent = '这次没跑成：' + (d.error || '未知') + '。修正输入后可重新提交。';
+      $('#errbox').style.display = 'block';
+      $('#result').classList.add('on');
+      $('#go').disabled = false;
+      $('#go').textContent = '重新生成';
+      return;
+    }
+    timer = setTimeout(poll, 900);
+  } catch (e) {
+    appendLog({t:'--:--:--', msg: e.message, level:'err'});
+    $('#go').disabled = false;
+    $('#go').textContent = '生成建议书';
+  }
+}
+
+/* ---------- 问客户：回答后重算 ---------- */
+function renderAsks(asks){
+  var box = $('#askbox');
+  if (!asks || !asks.length) { box.style.display = 'none'; box.innerHTML = ''; return; }
+  var h = '<div class="askhead">有 ' + asks.length +
+          ' 个类，因为业务描述没说清「你到底做不做」，报告里暂按「问客户」处理、' +
+          '标了 ⚠️。你回答后点下面的按钮：<b>只重算这些类和报告，判类结果不动</b>。</div>';
+  asks.forEach(function(a){
+    h += '<div class="askrow" data-cls="' + a.class_no + '">' +
+         '<div class="askq"><b>第 ' + a.class_no + ' 类</b>　' + esc(a.ask) + '</div>' +
+         '<div class="askbtns">' +
+         '<button class="mini" data-v="1">要做</button>' +
+         '<button class="mini" data-v="0">不做</button>' +
+         '</div></div>';
+  });
+  h += '<div style="margin-top:12px"><button class="ghost" id="submitask">按回答重算</button>' +
+       ' <span class="muted" id="askhint" style="font-size:12px"></span></div>';
+  box.innerHTML = h;
+  box.style.display = 'block';
+  box.querySelectorAll('.askrow').forEach(function(row){
+    row.querySelectorAll('.mini').forEach(function(b){
+      b.onclick = function(){
+        row.querySelectorAll('.mini').forEach(function(x){ x.className = 'mini'; });
+        b.className = 'mini sel' + (b.dataset.v === '0' ? ' no' : '');
+        row.dataset.ans = b.dataset.v;
+      };
+    });
+  });
+  $('#submitask').onclick = submitAnswers;
+}
+
+async function submitAnswers(){
+  var ans = {}, miss = 0;
+  document.querySelectorAll('#askbox .askrow').forEach(function(row){
+    if (row.dataset.ans === undefined) { miss++; return; }
+    ans[row.dataset.cls] = row.dataset.ans === '1';
+  });
+  if (miss) { $('#askhint').textContent = '还有 ' + miss + ' 个类没选'; return; }
+  var btn = $('#submitask');
+  btn.disabled = true;
+  $('#askhint').textContent = '重算中，大概半分钟…';
+  try {
+    var r = await fetch('/api/answer', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({jid: jid, answers: ans})
+    });
+    var d = await r.json();
+    if (!r.ok) throw new Error(d.error || '提交失败');
+    shown = 0;
+    $('#log').innerHTML = '';
+    $('#askbox').style.display = 'none';
+    $('#go').disabled = true;
+    $('#go').textContent = '重算中…';
+    poll();
+  } catch (e) {
+    $('#askhint').textContent = e.message;
+    btn.disabled = false;
+  }
+}
+
+async function loadMd(){
+  var r = await fetch('/api/md?jid=' + jid);
+  if (!r.ok) return;
+  var d = await r.json();
+  $('#preview').innerHTML = renderMd(d.md || '');
+  $('#preview').scrollTop = 0;
+}
+
+$('#dl').onclick = function(){ if (jid) location.href = '/api/docx?jid=' + jid; };
+
+/* ---------- 历史任务 ---------- */
+var HIST = [];
+
+async function loadHistory(){
+  try {
+    var r = await fetch('/api/jobs?limit=30');
+    var d = await r.json();
+    HIST = d.jobs || [];
+    var box = $('#hist');
+    if (!HIST.length) {
+      box.innerHTML = '<span class="muted">还没有记录</span>';
+      return;
+    }
+    box.innerHTML = '';
+    HIST.forEach(function(j){
+      var el = document.createElement('div');
+      el.className = 'hitem' + (j.id === jid ? ' on' : '');
+      el.dataset.jid = j.id;
+      var cls = {done:'b-ok', blocked:'b-block', error:'b-err',
+                 running:'b-run'}[j.status] || 'b-run';
+      var txt = {done:'已完成', blocked:'名称未过', error:'失败',
+                 running:'进行中'}[j.status] || j.status;
+      var nm = document.createElement('span');
+      nm.className = 'nm';
+      nm.innerHTML = '<span></span><span class="badge ' + cls + '">' + txt + '</span>';
+      nm.firstChild.textContent = j.name || j.id;
+      var tm = document.createElement('span');
+      tm.className = 'tm';
+      tm.textContent = (j.created || '').slice(5, 16);
+      el.appendChild(nm);
+      el.appendChild(tm);
+      el.onclick = function(){ openJob(j.id); };
+      box.appendChild(el);
+    });
+  } catch (e) { /* 历史加载失败不影响主流程 */ }
+}
+
+async function openJob(id){
+  jid = id;
+  $('#result').classList.remove('on');
+  $('#log').innerHTML = '';
+  $('#askbox').style.display = 'none';
+  shown = 0;
+  clearTimeout(timer);
+  document.querySelectorAll('.hitem').forEach(function(x){
+    x.classList.toggle('on', x.dataset.jid === id);
+  });
+  try {
+    var r = await fetch('/api/status?jid=' + id);
+    if (!r.ok) throw new Error('任务不存在');
+    var d = await r.json();
+    var logs = d.log || [];
+    for (; shown < logs.length; shown++) appendLog(logs[shown]);
+    paintSteps(d.step || {idx:0}, d.status);
+
+    if (d.status === 'done' || d.status === 'blocked') {
+      $('#rname').textContent = (d.name || '') + (d.status === 'blocked'
+        ? ' · 名称初步意见（未通过）' : ' · 商标注册建议书');
+      if (d.status === 'blocked') {
+        $('#errbox').textContent = '这个名字存在《商标法》上的绝对障碍，'
+          + '没有排类别，也没有做近似检索。下面是改名建议。';
+        $('#errbox').style.display = 'block';
+      } else {
+        $('#errbox').style.display = 'none';
+      }
+      $('#result').classList.add('on');
+      renderAsks(d.asks);
+      await loadMd();
+      $('#go').disabled = false;
+      $('#go').textContent = '再生成一份';
+    } else if (d.status === 'running') {
+      timer = setTimeout(poll, 900);
+    } else {
+      $('#errbox').textContent = '这个任务没跑成：' + (d.error || '未知');
+      $('#errbox').style.display = 'block';
+      $('#result').classList.add('on');
+    }
+  } catch (e) {
+    appendLog({t:'--:--:--', msg: e.message, level:'err'});
+  }
+}
+
+loadHistory();
+$('#toggle').onclick = function(){
+  previewOn = !previewOn;
+  $('#preview').style.display = previewOn ? 'block' : 'none';
+  $('#toggle').textContent = previewOn ? '隐藏预览' : '显示预览';
+};
+
+function esc(s){
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+function inline(s){
+  return esc(s)
+    .replace(/!\[[^\]]*\]\(([^)]+)\)/g, function(_, p){
+      var m = p.match(/thumb[\\\/]([A-Za-z0-9]+)\.jpg/);
+      return m ? '<img class="thumb" src="/api/thumb?no=' + m[1] + '" alt="">' : '';
+    })
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/`([^`]+?)`/g, '<code>$1</code>')
+    .replace(/(^|[^*])\*([^*]+?)\*/g, '$1<em>$2</em>');
+}
+function renderMd(md){
+  var lines = md.split('\n');
+  var out = [], i = 0, listOpen = false, tbl = null;
+
+  function closeList(){ if (listOpen) { out.push('</ul>'); listOpen = false; } }
+  function flushTbl(){
+    if (!tbl) return;
+    var rows = tbl.filter(function(r){
+      return !r.every(function(c){ return /^:?-{2,}:?$/.test(c); });
+    });
+    if (rows.length) {
+      out.push('<table>');
+      rows.forEach(function(cells, idx){
+        var tag = idx === 0 ? 'th' : 'td';
+        out.push('<tr>' + cells.map(function(c){
+          return '<' + tag + '>' + inline(c) + '</' + tag + '>';
+        }).join('') + '</tr>');
+      });
+      out.push('</table>');
+    }
+    tbl = null;
+  }
+
+  while (i < lines.length) {
+    var raw = lines[i];
+    var s = raw.trim();
+
+    if (s.startsWith('|')) {
+      closeList();
+      tbl = tbl || [];
+      tbl.push(s.replace(/^\||\|$/g, '').split('|').map(function(c){ return c.trim(); }));
+      i++; continue;
+    }
+    flushTbl();
+    if (!s) { closeList(); i++; continue; }
+
+    var m = s.match(/^(#{1,4})\s+(.*)$/);
+    if (m) {
+      closeList();
+      var lv = m[1].length;
+      out.push('<h' + lv + '>' + inline(m[2]) + '</h' + lv + '>');
+      i++; continue;
+    }
+    if (s.charAt(0) === '>') {
+      closeList();
+      out.push('<blockquote>' + inline(s.replace(/^>\s?/, '')) + '</blockquote>');
+      i++; continue;
+    }
+    m = raw.match(/^(\s*)[-*]\s+(.*)$/);
+    if (m) {
+      if (!listOpen) { out.push('<ul>'); listOpen = true; }
+      out.push('<li>' + inline(m[2]) + '</li>');
+      i++; continue;
+    }
+    m = raw.match(/^\s*(\d+)[.)]\s+(.*)$/);
+    if (m) {
+      closeList();
+      out.push('<p>' + m[1] + '. ' + inline(m[2]) + '</p>');
+      i++; continue;
+    }
+    closeList();
+    out.push('<p>' + inline(s) + '</p>');
+    i++;
+  }
+  flushTbl(); closeList();
+  return out.join('\n');
+}
+</script>
+</body>
+</html>
